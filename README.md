@@ -30,12 +30,10 @@ Currently at **Tango Analytics**, I own pipelines processing **8M+ retail transa
 | Project | What it shows |
 |---|---|
 | [Customer Data Integration and Transformation Pipeline](https://github.com/PriyankaValluri/customer-data-integration-pipeline) | Informatica PowerCenter ETL, SQL/PL/SQL/Spark SQL, AWS Big Data, 2M+ transactions daily, 99% accuracy |
-| GCP Retail Data Platform | BigQuery + Dataflow + Pub/Sub + Composer, medallion layers, dbt models, data quality checks |
-| Databricks Medallion Pipeline | PySpark + Delta Lake, incremental loads, SCD handling, reconciliation |
-| AWS Banking Risk Platform | S3 + Glue + Redshift, governed marts, audit lineage (sanitized sample) |
-| Streaming Event Pipeline | Kafka / Pub/Sub → BigQuery & Delta Lake, dead-letter handling, alerting |
-| dbt Analytics Engineering | Tested, documented BigQuery models with freshness and quality tests |
-| Reusable Pipeline Framework | Config-driven ETL/ELT patterns for ingestion, transformation, and validation |
+| [GCP Real-Time Retail Sales Streaming](https://github.com/PriyankaValluri/gcp-realtime-retail-sales-streaming) | Learning project: Pub/Sub, Dataflow (Apache Beam), and BigQuery with synthetic data, a local demo, tests, and dead-letter handling |
+| [Azure Sales & Inventory Analytics](https://github.com/PriyankaValluri/azure-sales-inventory-analytics) | Learning project: Data Factory, ADLS Gen2 medallion layers, Synapse/Fabric SQL marts, and Power BI-ready KPIs with a local Python demo |
+| [Real-Time Fraud Detection Pipeline](https://github.com/PriyankaValluri/realtime-fraud-detection-pipeline) | Learning project: Kafka and Spark Structured Streaming with an explainable rule-based engine, synthetic data, and local simulation |
+| [Power BI KPI Dashboard](https://github.com/PriyankaValluri/powerbi-kpi-dashboard-project) | Learning project: star schema, DAX measures, and a Python check so every KPI can be verified |
 
 > Portfolio projects use synthetic data and demonstrate patterns from my production experience. No employer code or data is included.
 
@@ -68,9 +66,9 @@ Currently at **Tango Analytics**, I own pipelines processing **8M+ retail transa
 
 **Professional certifications**
 - AWS Certified Data Engineer — Amazon Web Services (AWS)
-- Snowflake Pro Associate / SnowPro Core Certification — Snowflake
+- SnowPro Associate: Platform Certification — Snowflake ([verify](https://achieve.snowflake.com/418ec905-d416-4e69-ac0e-e23c14b27690))
 - Microsoft Certified: Power BI Data Analyst Associate — Microsoft
-- Oracle Data Platform Foundations Associate — Oracle (2025, expires Oct 2027)
+- Oracle Data Platform 2025 Foundations Associate — Oracle (2025)
 
 **LinkedIn Learning professional certificates & cert prep**
 - Microsoft Azure AI Essentials Professional Certificate by Microsoft and LinkedIn — Oct 2025
