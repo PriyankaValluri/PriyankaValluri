@@ -29,6 +29,7 @@ Currently at **Tango Analytics**, I own pipelines processing **8M+ retail transa
 
 | Project | What it shows |
 |---|---|
+| [Customer Data Integration and Transformation Pipeline](https://github.com/PriyankaValluri/customer-data-integration-pipeline) | Informatica PowerCenter ETL, SQL/PL/SQL/Spark SQL, AWS Big Data, 2M+ transactions daily, 99% accuracy |
 | GCP Retail Data Platform | BigQuery + Dataflow + Pub/Sub + Composer, medallion layers, dbt models, data quality checks |
 | Databricks Medallion Pipeline | PySpark + Delta Lake, incremental loads, SCD handling, reconciliation |
 | AWS Banking Risk Platform | S3 + Glue + Redshift, governed marts, audit lineage (sanitized sample) |
@@ -65,10 +66,22 @@ Currently at **Tango Analytics**, I own pipelines processing **8M+ retail transa
 
 ## Certifications
 
-- AWS Certified Data Engineer
-- Snowflake Pro – Associate
-- Microsoft Certified: Data Analyst Associate (Power BI)
-- Oracle Data Platform – Foundations Associate
+**Professional certifications**
+- AWS Certified Data Engineer — Amazon Web Services (AWS)
+- Snowflake Pro Associate / SnowPro Core Certification — Snowflake
+- Microsoft Certified: Power BI Data Analyst Associate — Microsoft
+- Oracle Data Platform Foundations Associate — Oracle (2025, expires Oct 2027)
+
+**LinkedIn Learning professional certificates & cert prep**
+- Microsoft Azure AI Essentials Professional Certificate by Microsoft and LinkedIn — Oct 2025
+- Microsoft Azure Data Engineer Associate (DP-203) Cert Prep by Microsoft Press — LinkedIn, Oct 2025
+- Microsoft Power BI Data Analyst Associate (PL-300) Cert Prep by Microsoft Press (2024) — LinkedIn, Oct 2025
+
+**Earlier foundations**
+- CLP: Advanced Programming in C — Cisco Networking Academy, Mar 2019
+- Certificate of Merit — Oxford University Press
+- MTA: Introduction to Programming Using Python — Microsoft, May 2019
+- MTA: HTML5 Application Development Fundamentals — Microsoft, Jun 2019
 
 ## Education
 
