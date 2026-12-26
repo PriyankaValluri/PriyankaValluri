@@ -1,18 +1,83 @@
-## Hello, I’m Priyanka Valluri! I hold a Master’s degree in Computer Science from Troy University and bring over 4+ years of professional experience as a Data Analyst and Data Engineer across organizations such as Tango and HCCB (Hindustan Coca-Cola beverages) pvt. Ltd. My expertise lies in designing, developing, and optimizing ETL pipelines and cloud-based data solutions, designing interactive Power BI and Tableau dashboards, and leveraging advanced analytics tools like Python, Advanced SQL, and DAX.
-Some of my accomplishments include: Built and maintained ETL pipelines using Python, SQL, and AWS Glue, improving data processing speed by 30%. Refined SQL queries through index optimization, cutting query execution time by 20%. Automated data validation and cleaning workflows, reducing manual effort and reporting errors by 25%. I’ve also translated analytical findings into data-backed product recommendations, contributing to a 10% increase in user engagement. At Troy University, I designed and implemented a secure cloud storage system on AWS S3, leveraging a Blowfish + AES-256 hybrid encryption mechanism.
-My skill set includes advanced knowledge of Advanced SQL, Python, GCP (BigQuery, Dataflow, Pub/Sub), AWS (Glue, Redshift), and data modeling. Certified as an AWS Certified Data Engineer - Associate and Snowflake Associate, I continuously strive to stay updated on emerging technologies in data science and analytics. I invite you to explore my portfolio to see my projects, accomplishments, and journey in greater detail. Let’s connect to discuss how data can drive meaningful solutions!
+# Hi, I'm Priyanka Valluri 👋
 
-<!--
-**PriyankaValluri/PriyankaValluri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Engineer | Data Analyst**
 
-Here are some ideas to get you started:
+I build cloud data platforms that turn raw, multi-source data into reliable, analytics-ready datasets. My strongest work is on **Google Cloud Platform** — BigQuery, Dataflow, and Pub/Sub — with production experience across **AWS** and **Azure** as well.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently at **Tango Analytics**, I own pipelines processing **8M+ retail transactions daily** for pricing, store-location, and business-insight reporting. I started as a Data Analyst building KPI dashboards for sales and operations leaders, so I design pipelines business-first: start from the question, then build the data product that answers it.
+
+- Improved query performance by **~30%** through dimensional modeling, partitioning, and clustering
+- Reduced data inconsistencies by **25%** with automated data quality checks and monitoring
+- Cut new-pipeline build effort by **20%** with a reusable, modular pipeline framework
+- Previously delivered secure, governed data environments for banking risk reporting and machine learning
+
+## Tech Stack
+
+**Languages & Processing:** Python · SQL · PySpark · Apache Spark · Shell Scripting
+
+**Google Cloud:** BigQuery · Dataflow · Pub/Sub · Cloud Storage · Dataproc · Cloud Composer · Cloud Functions · IAM
+
+**AWS & Azure:** S3 · Redshift · Glue · Athena · EMR · Lambda · Kinesis · Azure Data Factory · ADLS · Synapse · Fabric
+
+**Data Platforms:** Databricks · Snowflake · dbt · Delta Lake
+
+**Engineering:** ETL/ELT · Dimensional Modeling (Star/Snowflake) · CDC · Medallion Architecture · Data Quality & Governance · Apache Kafka · MongoDB · Apache Airflow · CI/CD · Splunk · Dynatrace
+
+**Analytics & BI:** Power BI · Tableau · A/B Testing & Experimentation · Statistical Analysis
+
+## Featured Work
+
+| Project | What it shows |
+|---|---|
+| GCP Retail Data Platform | BigQuery + Dataflow + Pub/Sub + Composer, medallion layers, dbt models, data quality checks |
+| Databricks Medallion Pipeline | PySpark + Delta Lake, incremental loads, SCD handling, reconciliation |
+| AWS Banking Risk Platform | S3 + Glue + Redshift, governed marts, audit lineage (sanitized sample) |
+| Streaming Event Pipeline | Kafka / Pub/Sub → BigQuery & Delta Lake, dead-letter handling, alerting |
+| dbt Analytics Engineering | Tested, documented BigQuery models with freshness and quality tests |
+| Reusable Pipeline Framework | Config-driven ETL/ELT patterns for ingestion, transformation, and validation |
+
+> Portfolio projects use synthetic data and demonstrate patterns from my production experience. No employer code or data is included.
+
+## Key Projects
+
+- **Retail Analytics Platform** — End-to-end Databricks and Redshift pipelines processing 8M+ transactions daily, unifying sales, customer, and store-operations data for pricing, store-location, and business-insight reporting, with a GCP-equivalent design in BigQuery and Dataflow.
+- **Banking Risk Reporting Platform** — Secure, governed AWS data environment for banking risk reporting and machine learning, with dimensional models and curated data marts for risk, customer-analytics, and executive teams.
+- **Sales & Operations KPI Automation** — Automated Power BI dashboards and standardized SQL/Python extraction replacing manual weekly and monthly reporting.
+- **Streaming & Event Data** — Kafka and Pub/Sub event pipelines landing in Delta Lake and BigQuery, orchestrated with Airflow and Cloud Composer, with retries and monitoring for near-real-time analytics.
+- **Experimentation & A/B Testing** — Analysis of pipeline outputs and product changes with clear impact readouts for merchandising and product teams.
+- **Data Quality & Governance Program** — Automated validation, monitoring, alerting, data dictionaries, and lineage, cutting inconsistencies by 25%.
+- **Reusable Pipeline Framework** — Modular, configurable ETL/ELT framework on Databricks and Airflow that cut new-pipeline development effort by 20%.
+- **Cloud Migration & Modernization** — Batch workloads moved to cloud-native services across GCP, AWS, and Azure with partitioning, clustering, and incremental loads.
+- **Self-Serve Analytics Enablement** — Curated datasets and semantic layers on BigQuery and Snowflake with documented definitions and governed access.
+- **Data Platform Cost Optimization** — Right-sized Spark and BigQuery workloads, partitioned large tables, and incremental loads within performance SLAs.
+- **Incident Response & Reliability** — Monitoring, alerting, runbooks, and postmortem reviews for critical pipelines.
+
+## Experience
+
+- **Data Engineer — Tango Analytics** · Irving, TX · Feb 2024 – Present
+  GCP-native pipelines (BigQuery, Dataflow, Pub/Sub) processing 8M+ retail transactions daily; Databricks and Redshift pipelines; dbt, Kafka, data quality and governance.
+- **Data Engineer — McKinsey & Company (Client Engagement)** · Remote · Sep 2022 – Jan 2024
+  Governed BigQuery data marts and AWS data environments for banking risk reporting and machine learning.
+- **Data Analyst — HCCB** · Hyderabad, India · Oct 2021 – Jul 2022
+  SQL/Python automation and Power BI dashboards for sales, distribution, and inventory.
+- **Data Analyst — Tiger Analytics** · Hyderabad, India · Sep 2019 – Sep 2021
+  Python/SQL data profiling, Power BI/Tableau KPI dashboards, A/B test and survey analysis.
+
+## Certifications
+
+- AWS Certified Data Engineer
+- Snowflake Pro – Associate
+- Microsoft Certified: Data Analyst Associate (Power BI)
+- Oracle Data Platform – Foundations Associate
+
+## Education
+
+- **Master of Science, Computer Science** — Troy University, Troy, AL, USA
+- **Bachelor of Technology, Computer Science & Engineering** — Jawaharlal Nehru Technological University, Hyderabad, India
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/vpriyanka14/
+- Email: gandhipriya899@gmail.com
+
+Open to Data Engineer, BI Engineer, and Data Analyst roles. I enjoy talking about GCP data platforms, data modeling, and building data products people actually trust.
